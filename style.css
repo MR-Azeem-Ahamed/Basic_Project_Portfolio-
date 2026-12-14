@@ -1,0 +1,160 @@
+
+html {
+  background-color: #eaf1f5;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  line-height: 1.6;
+}
+
+
+h1 {
+  color: #0f4c5c;
+  font-size: 32px;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  color: #0f4c5c;
+  font-size: 26px;
+}
+
+h3 {
+  color: #475569;
+  font-weight: normal;
+  font-size: 18px;
+}
+
+h4, h5 {
+  color: #0f4c5c;
+  font-size: 16px;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: #e2e8f0;
+  margin: 25px 0;
+}
+
+
+img {
+  border-radius: 20px;
+  padding-right: 3px;
+  padding-left: 3px;
+  padding-bottom: 3px;
+  padding-top: 3px;
+  border: 4px solid #0f4c5c;
+  object-fit: cover;
+  margin-top: 15px;
+}
+
+
+a {
+  display: inline-block;
+  background-color: #0f4c5c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 6px 4px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+
+a:hover {
+  background-color: #e36414;
+  color: #ffffff;
+}
+
+a:active {
+  background-color: #9a031e;
+}
+
+
+a[href*="home"]::before,
+a[href*="Portfolio"]::before {
+  content: "🏠  ";
+}
+
+a[href*="about"]::before {
+  content: "👤  ";
+}
+
+a[href*="contact"]::before {
+  content: "✉️  ";
+}
+
+a[href*="github"]::before {
+  content: "💻  ";
+}
+
+a[href*="linkedin"]::before {
+  content: "🔗  ";
+}
+
+
+ul {
+  background-color: #f8fafc;
+  padding: 18px 35px;
+  border-radius: 8px;
+  border: 2px solid #0f4c5c;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  border: 1px solid #cbd5e1;
+}
+
+caption {
+  font-weight: bold;
+  font-size: 18px;
+  color: #0f4c5c;
+  margin-bottom: 10px;
+}
+
+th {
+  background-color: #0f4c5c;
+  color: #ffffff;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+
+footer {
+  margin-top: 35px;
+  padding-top: 15px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
